@@ -1,0 +1,31 @@
+{
+  "name": "@rag-kitchen/api",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "data:ingest": "tsx src/scripts/ingest-demo-data.ts"
+  },
+  "dependencies": {
+    "@rag-kitchen/retriever": "workspace:*",
+    "@rag-kitchen/ranker": "workspace:*",
+    "@rag-kitchen/compressor": "workspace:*",
+    "@rag-kitchen/generator": "workspace:*",
+    "@rag-kitchen/pipeline": "workspace:*",
+    "hono": "^3.9.2",
+    "zod": "^3.22.4",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.8.0",
+    "@types/cors": "^2.8.14",
+    "tsx": "^3.14.0",
+    "typescript": "^5.2.2",
+    "vitest": "^0.34.6",
+    "eslint": "^8.48.0"
+  }
+}

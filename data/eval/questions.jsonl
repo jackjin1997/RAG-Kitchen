@@ -1,0 +1,30 @@
+{"id": "q001", "query": "What is RAG and how does it work?", "category": "definition"}
+{"id": "q002", "query": "What are the advantages of dense retrieval over sparse retrieval?", "category": "comparison"}
+{"id": "q003", "query": "How does reciprocal rank fusion combine different retrieval methods?", "category": "technical"}
+{"id": "q004", "query": "What is the purpose of context compression in RAG systems?", "category": "technical"}
+{"id": "q005", "query": "What are common evaluation metrics for RAG systems?", "category": "evaluation"}
+{"id": "q006", "query": "How do you handle chunk size optimization in document processing?", "category": "implementation"}
+{"id": "q007", "query": "What is the difference between extractive and abstractive compression?", "category": "comparison"}
+{"id": "q008", "query": "Why is hybrid retrieval better than using only dense or sparse methods?", "category": "comparison"}
+{"id": "q009", "query": "How does query expansion improve retrieval performance?", "category": "technical"}
+{"id": "q010", "query": "What are the main challenges in implementing RAG systems?", "category": "challenges"}
+{"id": "q011", "query": "How do you prevent hallucination in RAG-generated answers?", "category": "challenges"}
+{"id": "q012", "query": "What is the role of reranking in RAG pipelines?", "category": "technical"}
+{"id": "q013", "query": "How do you optimize retrieval parameters for better performance?", "category": "optimization"}
+{"id": "q014", "query": "What are best practices for document preprocessing in RAG?", "category": "implementation"}
+{"id": "q015", "query": "How does BM25 scoring work in sparse retrieval?", "category": "technical"}
+{"id": "q016", "query": "What is the purpose of embeddings in dense retrieval?", "category": "technical"}
+{"id": "q017", "query": "How do you handle multi-modal data in RAG systems?", "category": "advanced"}
+{"id": "q018", "query": "What are the scalability considerations for production RAG systems?", "category": "scalability"}
+{"id": "q019", "query": "How do you implement caching in RAG pipelines?", "category": "optimization"}
+{"id": "q020", "query": "What is the difference between cross-encoders and bi-encoders in reranking?", "category": "technical"}
+{"id": "q021", "query": "How do you measure the quality of retrieved documents?", "category": "evaluation"}
+{"id": "q022", "query": "What are the trade-offs between retrieval speed and accuracy?", "category": "comparison"}
+{"id": "q023", "query": "How do you handle domain-specific terminology in RAG systems?", "category": "domain"}
+{"id": "q024", "query": "What is the role of vector databases in RAG architecture?", "category": "technical"}
+{"id": "q025", "query": "How do you implement real-time document updates in RAG systems?", "category": "implementation"}
+{"id": "q026", "query": "What are the benefits of using multiple embedding models?", "category": "technical"}
+{"id": "q027", "query": "How do you handle long documents that exceed context windows?", "category": "challenges"}
+{"id": "q028", "query": "What is the purpose of query rewriting in RAG pipelines?", "category": "technical"}
+{"id": "q029", "query": "How do you implement confidence scoring for generated answers?", "category": "implementation"}
+{"id": "q030", "query": "What are the security considerations for RAG systems?", "category": "security"}

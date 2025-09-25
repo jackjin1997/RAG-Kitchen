@@ -1,0 +1,25 @@
+{
+  "name": "@rag-kitchen/evals",
+  "version": "0.1.0",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "eval:baseline": "tsx src/scripts/run-baseline-eval.ts"
+  },
+  "dependencies": {
+    "@rag-kitchen/pipeline": "workspace:*",
+    "zod": "^3.22.4",
+    "csv-writer": "^1.6.0",
+    "csv-parser": "^3.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^3.14.0",
+    "typescript": "^5.2.2",
+    "vitest": "^0.34.6",
+    "eslint": "^8.48.0"
+  }
+}
